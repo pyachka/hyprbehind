@@ -1,0 +1,9 @@
+[repository]
+name = "hyprbehind"
+authors = ["pyachka"]
+
+[hyprbehind]
+description = "Hide windows behind your wallpaper and slide it apart to show them"
+authors = ["pyachka"]
+output = "out/hyprbehind.so"
+build = ["make -j$(nproc) all"]
